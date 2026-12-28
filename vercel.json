@@ -1,0 +1,22 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "images": {
+    "sizes": [
+      640,
+      1280
+    ],
+    "localPatterns": [
+      {
+        "pathname": "^/media/.*$",
+        "search": ""
+      }
+    ],
+    "qualities": [
+      75
+    ],
+    "formats": [
+      "image/webp"
+    ],
+    "minimumCacheTTL": 2678400
+  }
+}

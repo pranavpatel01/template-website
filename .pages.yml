@@ -1,0 +1,80 @@
+media:
+  - name: photos
+    label: Photos
+    input: media
+    output: /media
+    extensions: [jpg, jpeg, png, webp]
+    rename: random
+content:
+  - name: announcements
+    label: Announcements
+    type: file
+    path: content/announcements.json
+    format: json
+    list: true
+    fields:
+      - { name: title_gu, label: "Title (Gujarati)", type: string, required: true }
+      - { name: title_en, label: "Title (English)", type: string }
+      - { name: message_gu, label: "Message (Gujarati)", type: text }
+      - { name: message_en, label: "Message (English)", type: text }
+      - { name: event_date, label: "Event date", type: date, description: "Shown on the announcement. Leave empty if there is none." }
+      - { name: start, label: "Show from", type: date, description: "Leave empty to show it now." }
+      - { name: end, label: "Show until", type: date, description: "It disappears by itself after this day." }
+      - { name: important, label: "Show first", type: boolean }
+  - name: gallery
+    label: Photo gallery
+    type: file
+    path: content/gallery.json
+    format: json
+    list: true
+    fields:
+      - { name: image, label: Photo, type: image, required: true }
+      - { name: date, label: Date, type: date, description: "Newest photos appear first." }
+      - { name: caption_gu, label: "Caption (Gujarati)", type: string }
+      - { name: caption_en, label: "Caption (English)", type: string }
+  - name: timings
+    label: Temple timings
+    type: file
+    path: content/timings.json
+    format: json
+    fields:
+      - { name: morning_open, label: "Morning opening", type: string, required: true, pattern: "^([01][0-9]|2[0-4]):[0-5][0-9]$", description: "24-hour time, for example 05:00 or 16:30" }
+      - { name: mangala_aarti, label: "Mangala Aarti", type: string, required: true, pattern: "^([01][0-9]|2[0-4]):[0-5][0-9]$", description: "24-hour time, for example 05:00 or 16:30" }
+      - { name: bhog, label: "Bhog and Naivedyam", type: string, required: true, pattern: "^([01][0-9]|2[0-4]):[0-5][0-9]$", description: "24-hour time, for example 05:00 or 16:30" }
+      - { name: morning_close, label: "Morning closing", type: string, required: true, pattern: "^([01][0-9]|2[0-4]):[0-5][0-9]$", description: "24-hour time, for example 05:00 or 16:30" }
+      - { name: evening_open, label: "Evening opening", type: string, required: true, pattern: "^([01][0-9]|2[0-4]):[0-5][0-9]$", description: "24-hour time, for example 05:00 or 16:30" }
+      - { name: sandhya_aarti, label: "Sandhya Aarti", type: string, required: true, pattern: "^([01][0-9]|2[0-4]):[0-5][0-9]$", description: "24-hour time, for example 05:00 or 16:30" }
+      - { name: evening_close, label: "Evening closing", type: string, required: true, pattern: "^([01][0-9]|2[0-4]):[0-5][0-9]$", description: "24-hour time, for example 05:00 or 16:30" }
+      - name: special
+        label: Special days
+        type: object
+        list: true
+        description: "For festivals or closed days. These times replace the usual ones only on the dates you give."
+        fields:
+          - { name: start, label: "First day", type: date, required: true }
+          - { name: end, label: "Last day", type: date, description: "Leave empty for a single day." }
+          - { name: note_gu, label: "Note (Gujarati)", type: string }
+          - { name: note_en, label: "Note (English)", type: string }
+          - { name: all_day, label: "Open all day and night", type: boolean }
+          - { name: closed, label: "Closed all day", type: boolean }
+          - { name: morning_open, label: "Morning opening", type: string, pattern: "^([01][0-9]|2[0-4]):[0-5][0-9]$", description: "24-hour time, for example 05:00 or 16:30" }
+          - { name: morning_close, label: "Morning closing", type: string, pattern: "^([01][0-9]|2[0-4]):[0-5][0-9]$", description: "24-hour time, for example 05:00 or 16:30" }
+          - { name: evening_open, label: "Evening opening", type: string, pattern: "^([01][0-9]|2[0-4]):[0-5][0-9]$", description: "24-hour time, for example 05:00 or 16:30" }
+          - { name: evening_close, label: "Evening closing", type: string, pattern: "^([01][0-9]|2[0-4]):[0-5][0-9]$", description: "24-hour time, for example 05:00 or 16:30" }
+          - { name: mangala_aarti, label: "Mangala Aarti", type: string, pattern: "^([01][0-9]|2[0-4]):[0-5][0-9]$", description: "24-hour time, for example 05:00 or 16:30" }
+          - { name: bhog, label: "Bhog and Naivedyam", type: string, pattern: "^([01][0-9]|2[0-4]):[0-5][0-9]$", description: "24-hour time, for example 05:00 or 16:30" }
+          - { name: sandhya_aarti, label: "Sandhya Aarti", type: string, pattern: "^([01][0-9]|2[0-4]):[0-5][0-9]$", description: "24-hour time, for example 05:00 or 16:30" }
+  - name: festivals
+    label: Festivals
+    type: file
+    path: content/festivals.json
+    format: json
+    list: true
+    fields:
+      - { name: name_gu, label: "Name (Gujarati)", type: string, required: true }
+      - { name: name_en, label: "Name (English)", type: string }
+      - { name: subtitle_gu, label: "Tithi (Gujarati)", type: string }
+      - { name: subtitle_en, label: "Tithi (English)", type: string }
+      - { name: date, label: "Date this year", type: date, description: "Hidden by itself once the day has passed." }
+      - { name: description_gu, label: "Description (Gujarati)", type: text }
+      - { name: description_en, label: "Description (English)", type: text }
