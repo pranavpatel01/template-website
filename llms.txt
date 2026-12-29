@@ -1,0 +1,37 @@
+# Shree Chandramauleshwar Mahadev Mandir, Dholka
+
+> A Shiva temple in Dholka, Ahmedabad district, Gujarat, India, also called Parpotiya Mahadev. It is known for a translucent Sphatik (crystalline quartz) Shivling with rounded, bubble-like domes. The present temple dates from 1751 CE.
+
+Dates, history and beliefs below are as told by the temple's website and local tradition.
+
+## Pages
+- [English](https://shree-chandramauleshwar-mahadev-man.vercel.app/): history, timings, festivals, photos, directions
+- [Gujarati](https://shree-chandramauleshwar-mahadev-man.vercel.app/gu): the same information in Gujarati
+- [Current timings](https://shree-chandramauleshwar-mahadev-man.vercel.app/content/timings.json): always the latest, including special days
+- [Current announcements](https://shree-chandramauleshwar-mahadev-man.vercel.app/content/announcements.json)
+
+## Common questions
+
+### Where is Chandramauleshwar Mahadev Mandir?
+The temple is on Kalikund Road, near Lilajpur, in Dholka, Ahmedabad district, Gujarat 382225. It is about 40 km from Ahmedabad, roughly one hour by road.
+
+### What are the darshan timings?
+The temple is open every day from 5:00 AM to 12:00 PM and from 4:00 PM to 8:00 PM. Mangala Aarti is at 5:30 AM and Sandhya Aarti is at 6:30 PM.
+
+### Why is it called Parpotiya Mahadev?
+“Parpota” means bubble in Gujarati. The translucent Sphatik Shivling rises in rounded domes that look like water bubbles turned to stone, so devotees call the deity Parpotiya Mahadev.
+
+### How does the Shivling change with the moon?
+Devotees observe a pale mark in one small bubble of the Shivling. By tradition its white light is fully visible on Purnima, the full moon, and it shows no light on Amavasya, the new moon.
+
+### How old is the temple, and who built it?
+The present temple dates from 1751 CE (Samvat 1807). It was built by Antaji Rao during the Gaekwad Maratha administration of Baroda State.
+
+### How do I reach the temple from Ahmedabad?
+By road, take the Sarkhej–Dholka highway and head towards Kalikund and Lilajpur in Dholka. GSRTC buses run from Gitamandir and Nehrunagar. Dholka also has a railway station, and parking is available at the temple.
+
+### Which festivals are celebrated here?
+The main festivals are Maha Shivratri, the Mondays of Shravan and Kartiki Poonam. The Deepmala, the temple’s stone lamp pillar, is lit on Kartiki Poonam and Maha Shivratri.
+
+### How can I arrange a group darshan or Monday Abhishek?
+Contact the temple pujari on WhatsApp using the link on this page.
