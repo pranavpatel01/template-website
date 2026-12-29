@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shree-chandramauleshwar-mahadev-man.vercel.app/sitemap.xml
+Sitemap: https://www.chandramauleshwarmahadev.in/sitemap.xml

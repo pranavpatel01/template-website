@@ -5,10 +5,10 @@
 Dates, history and beliefs below are as told by the temple's website and local tradition.
 
 ## Pages
-- [English](https://shree-chandramauleshwar-mahadev-man.vercel.app/): history, timings, festivals, photos, directions
-- [Gujarati](https://shree-chandramauleshwar-mahadev-man.vercel.app/gu): the same information in Gujarati
-- [Current timings](https://shree-chandramauleshwar-mahadev-man.vercel.app/content/timings.json): always the latest, including special days
-- [Current announcements](https://shree-chandramauleshwar-mahadev-man.vercel.app/content/announcements.json)
+- [English](https://www.chandramauleshwarmahadev.in/): history, timings, festivals, photos, directions
+- [Gujarati](https://www.chandramauleshwarmahadev.in/gu): the same information in Gujarati
+- [Current timings](https://www.chandramauleshwarmahadev.in/content/timings.json): always the latest, including special days
+- [Current announcements](https://www.chandramauleshwarmahadev.in/content/announcements.json)
 
 ## Common questions
 
